@@ -1,4 +1,4 @@
-# Agent Harness
+# Harness 工程是 Agent 系统的核心竞争力 | Harness Engineering Is the Core Competitive Advantage of Agent Systems
 
 👋 你好！我是 Eighthdayy。
 
